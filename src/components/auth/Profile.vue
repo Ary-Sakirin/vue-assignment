@@ -29,14 +29,14 @@
                 <div class="text-center">
                   <img
                     class="profile-user-img img-fluid img-circle"
-                    src="../../dist/img/user4-128x128.jpg"
+                    src="@/dist/img/userprofile.jpg"
                     alt="User profile picture"
                   />
                 </div>
 
-                <h3 class="profile-username text-center">Nina Mcintire</h3>
+                <h3 class="profile-username text-center">Ary Sakirin</h3>
 
-                <p class="text-muted text-center">Software Engineer</p>
+                <p class="text-muted text-center">Software Development</p>
 
                 <ul class="list-group list-group-unbordered mb-3">
                   <li class="list-group-item">
@@ -137,7 +137,7 @@
                       <div class="user-block">
                         <img
                           class="img-circle img-bordered-sm"
-                          src="../../dist/img/user1-128x128.jpg"
+                          src="https://adminlte.io/themes/v3/dist/img/user1-128x128.jpg"
                           alt="user image"
                         />
                         <span class="username">
@@ -186,7 +186,7 @@
                       <div class="user-block">
                         <img
                           class="img-circle img-bordered-sm"
-                          src="../../dist/img/user7-128x128.jpg"
+                          src="https://adminlte.io/themes/v3/dist/img/user7-128x128.jpg"
                           alt="User Image"
                         />
                         <span class="username">
@@ -229,7 +229,7 @@
                       <div class="user-block">
                         <img
                           class="img-circle img-bordered-sm"
-                          src="../../dist/img/user6-128x128.jpg"
+                          src="https://adminlte.io/themes/v3/dist/img/user6-128x128.jpg"
                           alt="User Image"
                         />
                         <span class="username">
@@ -247,7 +247,7 @@
                         <div class="col-sm-6">
                           <img
                             class="img-fluid"
-                            src="../../dist/img/photo1.png"
+                            src="https://adminlte.io/themes/v3/dist/img/photo1.png"
                             alt="Photo"
                           />
                         </div>
@@ -257,12 +257,12 @@
                             <div class="col-sm-6">
                               <img
                                 class="img-fluid mb-3"
-                                src="../../dist/img/photo2.png"
+                                src="https://adminlte.io/themes/v3/dist/img/photo2.png"
                                 alt="Photo"
                               />
                               <img
                                 class="img-fluid"
-                                src="../../dist/img/photo3.jpg"
+                                src="https://adminlte.io/themes/v3/dist/img/photo3.jpg"
                                 alt="Photo"
                               />
                             </div>
@@ -270,12 +270,12 @@
                             <div class="col-sm-6">
                               <img
                                 class="img-fluid mb-3"
-                                src="../../dist/img/photo4.jpg"
+                                src="https://adminlte.io/themes/v3/dist/img/photo4.jpg"
                                 alt="Photo"
                               />
                               <img
                                 class="img-fluid"
-                                src="../../dist/img/photo1.png"
+                                src="https://adminlte.io/themes/v3/dist/img/photo1.png"
                                 alt="Photo"
                               />
                             </div>
@@ -339,7 +339,10 @@
                             plaxo ideeli hulu weebly balihoo...
                           </div>
                           <div class="timeline-footer">
-                            <a href="#" class="btn btn-primary btn-sm"
+                            <a
+                              href="#"
+                              class="btn btn-primary btn-sm"
+                              style="margin-right: 5px"
                               >Read more</a
                             >
                             <a href="#" class="btn btn-danger btn-sm">Delete</a>

@@ -83,10 +83,9 @@
               Sign up using Google+
             </a>
           </div>
-
-          <a href="/" class="text-center"
-            >I already have a membership</a
-          >
+          <RouterLink :to="{ path: '/' }" class="text-center">
+            I already have a membership
+          </RouterLink>
         </div>
         <!-- /.form-box -->
       </div>

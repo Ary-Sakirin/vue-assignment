@@ -176,6 +176,11 @@
           <i class="fas fa-th-large"></i>
         </a>
       </li>
+      <li class="nav-item">
+        <RouterLink :to="{ path: '/' }" class="nav-link text-danger">
+          Sign Out
+        </RouterLink>
+      </li>
     </ul>
   </nav>
   <!-- /.navbar -->
