@@ -411,10 +411,11 @@
                           </h3>
 
                           <div class="timeline-body">
-                            <img src="https://placehold.it/150x100" alt="..." />
-                            <img src="https://placehold.it/150x100" alt="..." />
-                            <img src="https://placehold.it/150x100" alt="..." />
-                            <img src="https://placehold.it/150x100" alt="..." />
+                            <img
+                              src="https://upload.wikimedia.org/wikipedia/commons/7/7d/Angkor_Wat_Reflection_%2846810498612%29.jpg"
+                              alt="..."
+                              style="width: 200px"
+                            />
                           </div>
                         </div>
                       </div>
