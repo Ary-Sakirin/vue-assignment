@@ -29,7 +29,7 @@
                 <div class="text-center">
                   <img
                     class="profile-user-img img-fluid img-circle"
-                    src="@/dist/img/userprofile.jpg"
+                    src="@/assets/img/userprofile.jpg"
                     alt="User profile picture"
                   />
                 </div>
